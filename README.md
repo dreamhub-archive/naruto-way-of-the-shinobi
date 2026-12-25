@@ -20,7 +20,7 @@ This is **NWOTS**, the codebase two other preserved games were built from. It is
 | **Contents** | 17 source files · 2 maps · 149 icon sheets · 2 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/naruto-way-of-the-shinobi
+https://atomixentertainment.org/naruto-way-of-the-shinobi
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
